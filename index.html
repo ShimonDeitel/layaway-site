@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Layaway — Installment Tracker</title>
+<style>
+  :root {
+    --slate: #333c52;
+    --slate-deep: #1e2436;
+    --gold: #cca23d;
+    --gold-bright: #edc25a;
+    --bead-empty: #d9dce4;
+    --ink: #232838;
+    --bg: #f4f4f8;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Helvetica Neue", Arial, sans-serif;
+    background: var(--bg);
+    color: var(--ink);
+  }
+  header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 24px 6vw;
+  }
+  .logo { font-weight: 800; font-size: 20px; }
+  .logo span { color: var(--gold); }
+  nav a {
+    color: var(--ink);
+    text-decoration: none;
+    margin-left: 24px;
+    font-size: 14px;
+    opacity: 0.75;
+  }
+  .hero {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 48px;
+    padding: 40px 6vw 80px;
+    max-width: 1200px;
+    margin: 0 auto;
+  }
+  .hero-copy { flex: 1 1 420px; min-width: 280px; }
+  .hero h1 {
+    font-size: clamp(36px, 6vw, 54px);
+    line-height: 1.08;
+    margin: 0 0 20px;
+    font-weight: 800;
+  }
+  .hero h1 em { font-style: normal; color: var(--gold); }
+  .hero p {
+    font-size: 18px;
+    line-height: 1.6;
+    color: #454c5e;
+    max-width: 480px;
+  }
+  .cta {
+    display: inline-block;
+    margin-top: 28px;
+    padding: 14px 28px;
+    background: var(--slate);
+    color: white;
+    border-radius: 14px;
+    text-decoration: none;
+    font-weight: 700;
+    box-shadow: 0 10px 30px rgba(51,60,82,0.25);
+  }
+  .card-wrap { flex: 1 1 340px; display: flex; justify-content: center; }
+  .plan-card {
+    width: 320px;
+    background: var(--slate);
+    border-radius: 24px;
+    padding: 28px;
+    color: white;
+  }
+  .plan-card h3 { margin: 0 0 4px; font-size: 18px; }
+  .plan-card .sub { font-size: 13px; opacity: 0.7; margin-bottom: 20px; }
+  .necklace { display: flex; gap: 10px; margin-bottom: 20px; }
+  .bead {
+    width: 32px; height: 32px;
+    border-radius: 50%;
+    background: var(--bead-empty);
+  }
+  .bead.lit { background: var(--gold-bright); box-shadow: 0 0 12px rgba(237,194,90,0.6); }
+  .plan-progress-text { font-size: 15px; font-weight: 700; margin-bottom: 16px; }
+  .pay-btn {
+    display: block;
+    text-align: center;
+    padding: 12px;
+    background: var(--gold);
+    border-radius: 12px;
+    font-weight: 700;
+    font-size: 14px;
+  }
+
+  section.features {
+    background: white;
+    padding: 80px 6vw;
+  }
+  .features-grid {
+    max-width: 1100px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 32px;
+  }
+  .feature {
+    padding: 28px;
+    border-radius: 20px;
+    background: var(--bg);
+  }
+  .feature svg { width: 36px; height: 36px; color: var(--slate); margin-bottom: 16px; }
+  .feature h3 { margin: 0 0 8px; font-size: 18px; }
+  .feature p { margin: 0; color: #4c5568; font-size: 15px; line-height: 1.5; }
+
+  footer {
+    padding: 40px 6vw;
+    text-align: center;
+    color: #767d8f;
+    font-size: 13px;
+  }
+  footer a { color: var(--gold); text-decoration: none; margin: 0 10px; }
+</style>
+</head>
+<body>
+<header>
+  <div class="logo">Lay<span>away</span></div>
+  <nav>
+    <a href="privacy.html">Privacy</a>
+    <a href="terms.html">Terms</a>
+    <a href="support.html">Support</a>
+  </nav>
+</header>
+
+<div class="hero">
+  <div class="hero-copy">
+    <h1>Watch every <em>installment</em> light up a bead.</h1>
+    <p>Layaway tracks whatever you're paying off in pieces — a layaway order, a payment plan, a personal loan to a friend. One tap logs the exact installment amount, and your progress necklace fills in real time.</p>
+    <a class="cta" href="#">Get Layaway</a>
+  </div>
+  <div class="card-wrap">
+    <div class="plan-card">
+      <h3>Dining Table</h3>
+      <div class="sub">$500 of $600 paid</div>
+      <div class="necklace">
+        <div class="bead lit"></div>
+        <div class="bead lit"></div>
+        <div class="bead lit"></div>
+        <div class="bead lit"></div>
+        <div class="bead lit"></div>
+        <div class="bead"></div>
+      </div>
+      <div class="plan-progress-text">$100 left &middot; due in 24 days</div>
+      <div class="pay-btn">Pay Next Bead</div>
+    </div>
+  </div>
+</div>
+
+<section class="features">
+  <div class="features-grid">
+    <div class="feature">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="3"/><circle cx="4" cy="12" r="2"/><circle cx="20" cy="12" r="2"/><path d="M6 12h4m4 0h4"/></svg>
+      <h3>Bead necklace progress</h3>
+      <p>Every plan renders as a string of beads — one per installment — so payoff progress reads at a glance, not as a percentage.</p>
+    </div>
+    <div class="feature">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 11l3 3L22 4M2 12a10 10 0 1 0 20 0 10 10 0 0 0-20 0Z"/></svg>
+      <h3>Pay the Next Bead</h3>
+      <p>No typing required — one tap logs exactly the expected installment amount and lights up the next bead.</p>
+    </div>
+    <div class="feature">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>
+      <h3>Due-date aware</h3>
+      <p>See exactly how many days remain until your payoff deadline for every plan you're tracking.</p>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div>
+    <a href="privacy.html">Privacy Policy</a>
+    <a href="terms.html">Terms of Use</a>
+    <a href="support.html">Support</a>
+  </div>
+  <p>&copy; 2026 Layaway. All rights reserved.</p>
+</footer>
+</body>
+</html>
